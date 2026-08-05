@@ -3,7 +3,7 @@ from typing import TYPE_CHECKING
 from sqlmodel import SQLModel, Field, Relationship
 
 if TYPE_CHECKING:
-    from modelos.equipos import Equipo
+    from Modelos.equipos import Equipo
 
 
 class AmbienteBase(SQLModel):
